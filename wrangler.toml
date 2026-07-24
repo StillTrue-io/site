@@ -1,8 +1,7 @@
 name = "stilltrue"
 compatibility_date = "2025-09-01"
 
-# Static-assets-only project: no Worker script, just serve ./public.
-# `npx wrangler deploy` (Cloudflare's default build command) reads this and
-# uploads the assets. Every git push auto-deploys.
+# Static site served from the repo root — matches Cloudflare's auto-detected
+# "Output Directory: ." so `npx wrangler deploy` is deterministic on every push.
 [assets]
-directory = "./public"
+directory = "."
