@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StillTrue — continuous verification for FedRAMP 20x</title>
+<meta name="description" content="An engine that runs inside your boundary and continuously proves FedRAMP KSI controls hold. Signed, replayable evidence your assessor can re-execute.">
+<style>
+  :root { --ink:#1a1d21; --mut:#5b6472; --line:#e3e6ea; --bg:#ffffff; --acc:#0f4c81; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8eaed; --mut:#9aa3ae; --line:#2a2f36; --bg:#111417; --acc:#7ab3e0; }
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font:17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+         color:var(--ink); background:var(--bg); }
+  main { max-width:640px; margin:0 auto; padding:64px 24px 96px; }
+  h1 { font-size:1.9rem; line-height:1.25; margin-bottom:8px; }
+  .tag { color:var(--mut); margin-bottom:48px; }
+  h2 { font-size:1.15rem; margin:40px 0 12px; }
+  p { margin-bottom:14px; }
+  .mut { color:var(--mut); }
+  ol { margin:0 0 14px 22px; }
+  li { margin-bottom:10px; }
+  .rule { border:none; border-top:1px solid var(--line); margin:40px 0; }
+  a { color:var(--acc); }
+  .cta { border:1px solid var(--line); border-radius:8px; padding:20px 22px; margin-top:36px; }
+  .cta p { margin-bottom:8px; }
+  footer { margin-top:56px; color:var(--mut); font-size:.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>StillTrue</h1>
+  <p class="tag">Continuous verification for FedRAMP&nbsp;20x. Evidence that holds.</p>
+
+  <p>FedRAMP 20x replaces the yearly paper audit with ~45 Key Security Indicators, validated
+  continuously and submitted machine-readable, with an Ongoing Certification Report due every
+  three months. New Rev5 certifications end <strong>June&nbsp;11,&nbsp;2027</strong>.</p>
+
+  <p>Today, KSI evidence gets collected when someone runs the scripts. Batch, snapshot, upload.
+  Between runs, nobody is watching. When an assessor asks whether a control held last Tuesday at
+  3am, a last-week snapshot is not an answer.</p>
+
+  <h2>What StillTrue does</h2>
+  <ol>
+    <li><strong>Tests the claim, not the report.</strong> The engine runs inside your
+    authorization boundary and independently probes the running system. Evidence says the control
+    held when tested, not that a tool said so.</li>
+    <li><strong>Continuous, not batch.</strong> KSI state is verified as it changes, and your
+    quarterly OCR assembles itself from evidence that already exists.</li>
+    <li><strong>Replayable by your assessor.</strong> Every check emits a signed, tamper-evident
+    transcript. One command on the 3PAO side re-executes it and reproduces the result. The replay
+    harness for assessors will be free.</li>
+  </ol>
+
+  <p class="mut">Your credentials never leave your environment. The engine deploys inside the
+  boundary; no external service reaches in.</p>
+
+  <hr class="rule">
+
+  <h2>Where this stands</h2>
+  <p>StillTrue is being built now, in the open about its stage: there is no shipped product yet.
+  We are selecting two or three design partners — CSPs on the 20x path, and assessors — to shape
+  v1, which verifies one KSI family end-to-end. Design partners get material influence over the
+  roadmap and pricing locked for three years. Nothing is owed unless the pilot delivers.</p>
+
+  <div class="cta">
+    <p><strong>If your 20x evidence should be more than a snapshot:</strong></p>
+    <p><a href="mailto:founder@stilltrue.io">founder@stilltrue.io</a> — 30 minutes, and we will
+    show the difference between formatting evidence and proving it.</p>
+  </div>
+
+  <footer>
+    <p>StillTrue · stilltrue.io · No trackers on this page.</p>
+  </footer>
+</main>
+</body>
+</html>
