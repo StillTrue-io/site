@@ -1,7 +1,0 @@
-name = "stilltrue"
-compatibility_date = "2025-09-01"
-
-# Static site served from the repo root — matches Cloudflare's auto-detected
-# "Output Directory: ." so `npx wrangler deploy` is deterministic on every push.
-[assets]
-directory = "."
