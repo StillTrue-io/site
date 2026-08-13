@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>StillTrue — continuous verification for FedRAMP 20x</title>
-<meta name="description" content="Software you deploy inside your own authorization boundary that continuously tests whether FedRAMP 20x controls actually hold — not just that a tool reported them — and declares the coverage gaps.">
+<title>StillTrue — evidence for people who have to produce it</title>
+<meta name="description" content="Three things, all early: continuous verification for FedRAMP 20x, ADA website conformance for public bodies, and payroll register to general ledger reconciliation.">
 <style>
   :root { --ink:#1a1d21; --mut:#5b6472; --line:#e3e6ea; --bg:#ffffff; --acc:#0f4c81; }
   @media (prefers-color-scheme: dark) {
@@ -16,50 +16,50 @@
   main { max-width:640px; margin:0 auto; padding:64px 24px 96px; }
   h1 { font-size:1.9rem; line-height:1.25; margin-bottom:6px; }
   .tag { color:var(--mut); margin-bottom:44px; }
-  h2 { font-size:1.15rem; margin:38px 0 12px; }
+  h2 { font-size:1.15rem; margin:34px 0 8px; }
+  h2 a { text-decoration:none; }
+  h2 a:hover { text-decoration:underline; }
   p { margin-bottom:16px; }
-  ul { margin:0 0 16px 22px; }
-  li { margin-bottom:8px; }
   .mut { color:var(--mut); }
   .rule { border:none; border-top:1px solid var(--line); margin:38px 0; }
   a { color:var(--acc); }
   .cta { border:1px solid var(--line); border-radius:8px; padding:20px 22px; margin-top:34px; }
   .cta p { margin-bottom:8px; }
   footer { margin-top:54px; color:var(--mut); font-size:.85rem; }
+  footer p { margin-bottom:6px; }
 </style>
 </head>
 <body>
 <main>
   <h1>StillTrue</h1>
-  <p class="tag">Continuous verification for FedRAMP&nbsp;20x.</p>
+  <p class="tag">Evidence for people who have to produce it.</p>
 
-  <p>Your KSI evidence today is a snapshot: the collection scripts run, the JSON gets uploaded,
-  the report goes out. Between runs, nothing is watching. When an assessor asks whether a control
-  held last Tuesday at 3am, the honest answer is a snapshot from whenever the scripts last ran.</p>
+  <p>Three problems, all with the same shape: somebody is obliged to show that something is true —
+  to an assessor, to a regulator, to an auditor — and what they actually have is a spreadsheet and
+  a deadline.</p>
 
-  <h2>What you get</h2>
-  <ul>
-    <li>Software you deploy <strong>inside your own boundary</strong>. We never access your
-        environment and never hold your credentials.</li>
-    <li>It tests your controls continuously against the live system — evidence that a control
-        held when tested, not that another tool reported it did.</li>
-    <li>Your quarterly report assembles from proof that already exists, instead of being scraped
-        together the week it's due.</li>
-    <li>What it can't reach is declared up front — not discovered during assessment.</li>
-  </ul>
+  <p class="mut">All three are early. Where nothing is built yet, the page says so.</p>
 
   <hr class="rule">
 
-  <h2>Design partners</h2>
-  <p>No shipped product yet, and we are not pretending otherwise. We are taking two or three
-  design partners — CSPs on the 20x path, plus an assessor or two — to shape v1 around one KSI
-  family end to end. You get real say in what gets built and pricing locked for three years. You
-  owe nothing unless the pilot delivers.</p>
+  <h2><a href="/fedramp">FedRAMP 20x — continuous verification</a></h2>
+  <p>KSI evidence today is a snapshot from whenever the collection scripts last ran. Software you
+  deploy inside your own boundary that tests whether controls actually hold, continuously.
+  <span class="mut">Taking design partners. Nothing shipped yet.</span></p>
+
+  <h2><a href="/ada">ADA Title II — website conformance</a></h2>
+  <p>Public bodies must meet WCAG 2.1 AA by April 2027 or 2028. Scanners cover about a third of the
+  standard; the documents are the rest. Audit, remediation, and a signed statement.
+  <span class="mut">Free pilot audit.</span></p>
+
+  <h2><a href="/payroll">Payroll — register to general ledger</a></h2>
+  <p>Close software serves the person reviewing the reconciliation. The person preparing it still
+  builds the workpaper in Excel. <span class="mut">Free workbook, nothing to sign up for.</span></p>
 
   <div class="cta">
     <p><strong><a href="mailto:founder@stilltrue.io">founder@stilltrue.io</a></strong></p>
-    <p>Thirty minutes: the difference between formatting what a tool reported and testing whether
-    the control actually held.</p>
+    <p>One person. If you do any of this work and something above is wrong, I would rather hear it
+    than not.</p>
   </div>
 
   <footer>

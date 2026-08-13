@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StillTrue — payroll to the general ledger, for the person who prepares it</title>
+<meta name="description" content="A free workbook for reconciling the payroll register to the general ledger: expense accounts on period activity, balance sheet accounts on a roll-forward, a clearing proof that ages open items. Runs on your machine. Every default cited.">
+<style>
+  :root { --ink:#1a1d21; --mut:#5b6472; --line:#e3e6ea; --bg:#ffffff; --acc:#0f4c81; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8eaed; --mut:#9aa3ae; --line:#2a2f36; --bg:#111417; --acc:#7ab3e0; }
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font:17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+         color:var(--ink); background:var(--bg); }
+  main { max-width:640px; margin:0 auto; padding:64px 24px 96px; }
+  h1 { font-size:1.9rem; line-height:1.25; margin-bottom:6px; }
+  .tag { color:var(--mut); margin-bottom:44px; }
+  h2 { font-size:1.15rem; margin:38px 0 12px; }
+  p { margin-bottom:16px; }
+  ul { margin:0 0 16px 22px; }
+  li { margin-bottom:8px; }
+  .mut { color:var(--mut); }
+  .rule { border:none; border-top:1px solid var(--line); margin:38px 0; }
+  a { color:var(--acc); }
+  .cta { border:1px solid var(--line); border-radius:8px; padding:20px 22px; margin-top:34px; }
+  .cta p { margin-bottom:8px; }
+  footer { margin-top:54px; color:var(--mut); font-size:.85rem; }
+  footer p { margin-bottom:6px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>StillTrue</h1>
+  <p class="tag">Payroll to the general ledger, for the person who prepares it.</p>
+
+  <p>Close software is built for the person <em>reviewing</em> the reconciliation — the workflow,
+  the sign-off, the audit trail. The person preparing it still builds the workpaper in Excel and
+  uploads it as support.</p>
+
+  <p>So here is the workpaper. It is free, there is nothing to sign up for, and nothing you type
+  into it leaves your machine.</p>
+
+  <h2>What is in it</h2>
+  <ul>
+    <li><strong>Two proofs, not one.</strong> Expense accounts are proved on period activity.
+        Balance sheet accounts — net pay payable, tax payable, pension payable — are proved on a
+        roll-forward: opening, plus charged, plus remitted, against the closing balance. Templates
+        that use a single column for both produce a number that is not a variance.</li>
+    <li><strong>Register → journal as posted → GL.</strong> If the journal is a file you edit by
+        hand before posting, this separates a bad edit from a bad posting instead of leaving you
+        with one difference and no idea which half broke.</li>
+    <li><strong>A clearing account proof that ages open items.</strong> The test is not that the
+        balance is zero — a clearing account legitimately carries one when pay date and settlement
+        straddle the period end. The test is that the balance equals the open items you have
+        listed, and that nothing is quietly getting older.</li>
+    <li><strong>Pre-post checks</strong> for before the journal goes in: hours against the
+        timekeeping system, period-over-period movement by pay code, gross to net, net pay against
+        the payment file and the bank, whether the journal balances, and whether a leaver is still
+        being paid.</li>
+    <li><strong>Twenty-four reconciling items</strong>, each marked as normally legitimate,
+        normally an error, or check both — because finding the difference is quick and explaining
+        it is the work.</li>
+    <li><strong>A printable workpaper</strong> with prepared, reviewed and approved lines, scoped
+        to one account, that will not go green for an account it cannot find.</li>
+  </ul>
+
+  <hr class="rule">
+
+  <h2>Two things you should know before you trust it</h2>
+  <p><strong>I am not an accountant.</strong> I am a platform engineer. Every default in the
+  workbook is written down on a Sources tab with where it came from, so you can see what it was
+  based on and change it — and the handful that have no public source say so, in the file.</p>
+
+  <p><strong>I have an interest here.</strong> I am looking into whether there is a product in this
+  problem, which is why I would like to talk to people who do this job. The workbook is free either
+  way. There is no signup, no email gate, and it does not report anything back — no macros, no
+  add-ins, no connections.</p>
+
+  <h2>The workbook</h2>
+  <p><a href="/payroll-recon-workbook.xlsx"><strong>Download the workbook (.xlsx)</strong></a>
+  — opens with example rows filled in so you can see how it works. They are invented. Delete them.</p>
+
+  <div class="cta">
+    <p><strong><a href="mailto:founder@stilltrue.io">founder@stilltrue.io</a></strong></p>
+    <p>If a default is wrong for how your team works, tell me which one and I will change it.</p>
+    <p>And if you are willing: what is the part that usually breaks for you? That is the bit I
+    understand least.</p>
+  </div>
+
+  <footer>
+    <p class="mut">Free to use, copy and modify. No warranty — check your own numbers.</p>
+    <p class="mut">StillTrue is one person. The other things here are
+    <a href="/fedramp">FedRAMP continuous verification</a> and
+    <a href="/ada">ADA website conformance</a> — unrelated to this, and also early.</p>
+    <p><a href="/">StillTrue</a> · stilltrue.io · No trackers on this page.</p>
+  </footer>
+</main>
+</body>
+</html>
