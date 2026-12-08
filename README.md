@@ -1,30 +1,20 @@
 # stilltrue.io
 
-One venture, one page.
+Independent engineering & operational research trust page, plus unlisted research notes.
 
 | Path | File | What |
 |---|---|---|
-| `/` | `index.html` | ADA Title II website conformance |
-| `/ada` | `ada.html` | identical copy — the 3 emails sent 2026-08-06 link here, keep it working |
+| `/` | `public/index.html` | Minimal non-product trust page (`StillTrue · founder@stilltrue.io`) |
+| `/notes/nordic-b2b-2026` | `public/notes/nordic-b2b-2026.html` | Unlisted (`noindex`, disallowed in `robots.txt`, unlinked from `/`) 1-page Nordic B2B ordering snapshot shared after discovery calls |
+| `/robots.txt` | `public/robots.txt` | Blocks crawlers from `/notes/` |
 
-`index.html` and `ada.html` are byte-identical. **Edit `ada.html`, then `cp ada.html index.html`.**
+## Archives (`archive/`)
+Archived pages live outside `public/` so old experiments remain preserved without being served:
 
-## Archived 2026-08-31 (`archive/2026-08-31/`)
-Payroll ↔ GL was killed on K2b (`../experiment/runs/2026-08-31/KILL-LEDGER.md`); FedRAMP has been
-stalled since 25 sends / 0 replies. Their pages and the payroll workbook were moved out of `public/`,
-not deleted — **this repo is not under git, so nothing here is recoverable once removed.**
-
-- `payroll.html`, `payroll-recon-workbook.xlsx` — killed venture, lead magnet withdrawn
-- `fedramp.html` — stalled
-- `index-umbrella.html` — the old three-venture root
-
-FedRAMP outreach sent before 2026-08-13 pointed at the root, which now serves the ADA page.
-Those visitors land on ADA rather than a 404.
+- `archive/2026-12-08/` — `index.html`, `ada.html` (ADA Title II website conformance pages archived when clearing `/` to a neutral research trust page)
+- `archive/2026-08-31/` — `payroll.html`, `payroll-recon-workbook.xlsx`, `fedramp.html`, `index-umbrella.html`
 
 ## Conventions
-Static files, no build step, **no trackers, no analytics** — the Cloudflare Web Analytics beacon was
-removed 2026-08-31 because the page footer claims "No trackers on this page" and a page selling
-signed attestation cannot carry a false statement about itself.
+Static files, no build step, **no trackers, no analytics**, and no personal name in public markup (`StillTrue · founder@stilltrue.io`).
 
-Deploys to Cloudflare Workers static assets via `npx wrangler deploy` (`wrangler.jsonc`,
-`assets.directory` = repo root).
+Deploys automatically to Cloudflare Workers static assets on `git push origin main` (`wrangler.jsonc`, `assets.directory` = `./public`).
